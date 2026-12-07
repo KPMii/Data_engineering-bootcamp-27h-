@@ -1,0 +1,14 @@
+{
+  // Windows venvs put the interpreter in Scripts\ (Linux/macOS use bin/).
+  // Pointing at it explicitly stops VS Code from picking a global Python.
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+  "python.terminal.activateEnvironment": true,
+  "python.terminal.activateEnvInCurrentTerminal": true,
+
+  // The setup commands in SETUP.md are written for bash, so make the default
+  // integrated terminal Git Bash. Remove this line if you prefer PowerShell/CMD.
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+
+  // Keep the smoke-test helper importable from any folder.
+  "python.analysis.extraPaths": ["${workspaceFolder}/scripts"]
+}
